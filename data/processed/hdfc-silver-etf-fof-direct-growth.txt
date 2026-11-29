@@ -39,8 +39,8 @@ The scheme is seek to capital appreciation by investing in units of HDFC Silver 
 ### Returns and rankings
 Returns and rankings
 Name | 6M | 1Y | 3Y | All
-Fund returns | -40.9% | -6.4% | +25.1% | +25.0%
-Category average ( Commodities Silver ) | -42.6% | -2.9% | +26.6% | +19.7%
+Fund returns | -40.9% | -5.7% | +26.6% | +26.0%
+Category average ( Commodities Silver ) | -40.0% | -1.7% | +28.2% | +20.7%
 Rank ( Commodities Silver ) | -- | 6 | 4 | --
 
 ## Page Content
@@ -93,8 +93,8 @@ The scheme is seek to capital appreciation by investing in units of HDFC Silver 
 
 Returns and rankings
 Name | 6M | 1Y | 3Y | All
-Fund returns | -40.9% | -6.4% | +25.1% | +25.0%
-Category average ( Commodities Silver ) | -42.6% | -2.9% | +26.6% | +19.7%
+Fund returns | -40.9% | -5.7% | +26.6% | +26.0%
+Category average ( Commodities Silver ) | -40.0% | -1.7% | +28.2% | +20.7%
 Rank ( Commodities Silver ) | -- | 6 | 4 | --
 
 Exit load

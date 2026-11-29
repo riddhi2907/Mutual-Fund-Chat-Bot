@@ -39,9 +39,9 @@ The Scheme seeks to generate capital appreciation by investing in units of HDFC 
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +24.5% | +19.3% | +14.5% | +9.3%
-Category average ( Commodities Gold ) | +26.3% | +20.4% | +15.4% | +11.3%
-Rank ( Commodities Gold ) | 9 | 7 | 4 | --
+Fund returns | +25.6% | +19.9% | +14.8% | +9.5%
+Category average ( Commodities Gold ) | +27.4% | +21.0% | +15.8% | +11.5%
+Rank ( Commodities Gold ) | 6 | 6 | 3 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
@@ -93,9 +93,9 @@ The Scheme seeks to generate capital appreciation by investing in units of HDFC 
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +24.5% | +19.3% | +14.5% | +9.3%
-Category average ( Commodities Gold ) | +26.3% | +20.4% | +15.4% | +11.3%
-Rank ( Commodities Gold ) | 9 | 7 | 4 | --
+Fund returns | +25.6% | +19.9% | +14.8% | +9.5%
+Category average ( Commodities Gold ) | +27.4% | +21.0% | +15.8% | +11.5%
+Rank ( Commodities Gold ) | 6 | 6 | 3 | --
 
 Exit load
 Exit load of 1%, if redeemed within 15 days.
