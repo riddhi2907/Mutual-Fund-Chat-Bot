@@ -40,8 +40,8 @@ The scheme is seek to capital appreciation by investing in units of HDFC Silver 
 Returns and rankings
 Name | 6M | 1Y | 3Y | All
 Fund returns | -40.9% | -5.7% | +26.6% | +26.0%
-Category average ( Commodities Silver ) | -40.0% | -1.7% | +28.2% | +20.7%
-Rank ( Commodities Silver ) | -- | 6 | 4 | --
+Category average ( Commodities Silver ) | -40.0% | -1.8% | +28.1% | +20.7%
+Rank ( Commodities Silver ) | -- | 7 | 4 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
@@ -94,8 +94,8 @@ The scheme is seek to capital appreciation by investing in units of HDFC Silver 
 Returns and rankings
 Name | 6M | 1Y | 3Y | All
 Fund returns | -40.9% | -5.7% | +26.6% | +26.0%
-Category average ( Commodities Silver ) | -40.0% | -1.7% | +28.2% | +20.7%
-Rank ( Commodities Silver ) | -- | 6 | 4 | --
+Category average ( Commodities Silver ) | -40.0% | -1.8% | +28.1% | +20.7%
+Rank ( Commodities Silver ) | -- | 7 | 4 | --
 
 Exit load
 Exit load of 1%, if redeemed within 15 days.

@@ -41,7 +41,7 @@ Returns and rankings
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +25.6% | +19.9% | +14.8% | +9.5%
 Category average ( Commodities Gold ) | +27.4% | +21.0% | +15.8% | +11.5%
-Rank ( Commodities Gold ) | 6 | 6 | 3 | --
+Rank ( Commodities Gold ) | 8 | 7 | 4 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
@@ -95,7 +95,7 @@ Returns and rankings
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +25.6% | +19.9% | +14.8% | +9.5%
 Category average ( Commodities Gold ) | +27.4% | +21.0% | +15.8% | +11.5%
-Rank ( Commodities Gold ) | 6 | 6 | 3 | --
+Rank ( Commodities Gold ) | 8 | 7 | 4 | --
 
 Exit load
 Exit load of 1%, if redeemed within 15 days.
