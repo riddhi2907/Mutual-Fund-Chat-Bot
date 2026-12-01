@@ -3,7 +3,7 @@ Category: Commodities — Gold
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 27 Nov '26: ₹39.07
+NAV: 01 Dec '26: ₹38.68
 Min. for SIP: --
 Fund size (AUM): ₹11,488.11 Cr
 Expense ratio: 0.20%
@@ -39,14 +39,14 @@ The Scheme seeks to generate capital appreciation by investing in units of HDFC 
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +25.6% | +19.9% | +14.8% | +9.5%
+Fund returns | +24.4% | +19.8% | +14.7% | +9.4%
 Category average ( Commodities Gold ) | +27.4% | +21.0% | +15.8% | +11.5%
-Rank ( Commodities Gold ) | 8 | 7 | 4 | --
+Rank ( Commodities Gold ) | 5 | 6 | 4 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 27 Nov '26: ₹39.07
+NAV: 01 Dec '26: ₹38.68
 
 Min. for SIP: --
 
@@ -93,9 +93,9 @@ The Scheme seeks to generate capital appreciation by investing in units of HDFC 
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +25.6% | +19.9% | +14.8% | +9.5%
+Fund returns | +24.4% | +19.8% | +14.7% | +9.4%
 Category average ( Commodities Gold ) | +27.4% | +21.0% | +15.8% | +11.5%
-Rank ( Commodities Gold ) | 8 | 7 | 4 | --
+Rank ( Commodities Gold ) | 5 | 6 | 4 | --
 
 Exit load
 Exit load of 1%, if redeemed within 15 days.
