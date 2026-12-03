@@ -3,7 +3,7 @@ Category: Equity — Mid Cap
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 01 Dec '26: ₹233.62
+NAV: 02 Dec '26: ₹231.43
 Min. for SIP: ₹100
 Fund size (AUM): ₹1,00,687.07 Cr
 Expense ratio: 0.73%
@@ -39,14 +39,14 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +15.7% | +19.6% | +17.9% | +19.9%
+Fund returns | +14.8% | +18.9% | +17.9% | +19.8%
 Category average ( Equity Mid Cap ) | +14.6% | +15.7% | +17.3% | +18.4%
-Rank ( Equity Mid Cap ) | 14 | 4 | 7 | --
+Rank ( Equity Mid Cap ) | 16 | 4 | 8 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 01 Dec '26: ₹233.62
+NAV: 02 Dec '26: ₹231.43
 
 Min. for SIP: ₹100
 
@@ -93,9 +93,9 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +15.7% | +19.6% | +17.9% | +19.9%
+Fund returns | +14.8% | +18.9% | +17.9% | +19.8%
 Category average ( Equity Mid Cap ) | +14.6% | +15.7% | +17.3% | +18.4%
-Rank ( Equity Mid Cap ) | 14 | 4 | 7 | --
+Rank ( Equity Mid Cap ) | 16 | 4 | 8 | --
 
 Exit load
 Exit load of 1% if redeemed within 1 year.
