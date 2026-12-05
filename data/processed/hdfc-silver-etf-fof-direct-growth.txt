@@ -3,7 +3,7 @@ Category: Commodities — Silver
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 03 Dec '26: ₹25.82
+NAV: 04 Dec '26: ₹24.74
 Min. for SIP: ₹100
 Fund size (AUM): ₹3,787.89 Cr
 Expense ratio: 0.22%
@@ -39,14 +39,14 @@ The scheme is seek to capital appreciation by investing in units of HDFC Silver 
 ### Returns and rankings
 Returns and rankings
 Name | 6M | 1Y | 3Y | All
-Fund returns | -39.4% | -12.6% | +25.3% | +26.3%
+Fund returns | -41.9% | -14.8% | +23.7% | +24.9%
 Category average ( Commodities Silver ) | -40.0% | -1.8% | +28.1% | +20.7%
-Rank ( Commodities Silver ) | -- | 10 | 3 | --
+Rank ( Commodities Silver ) | -- | 7 | 2 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 03 Dec '26: ₹25.82
+NAV: 04 Dec '26: ₹24.74
 
 Min. for SIP: ₹100
 
@@ -93,9 +93,9 @@ The scheme is seek to capital appreciation by investing in units of HDFC Silver 
 
 Returns and rankings
 Name | 6M | 1Y | 3Y | All
-Fund returns | -39.4% | -12.6% | +25.3% | +26.3%
+Fund returns | -41.9% | -14.8% | +23.7% | +24.9%
 Category average ( Commodities Silver ) | -40.0% | -1.8% | +28.1% | +20.7%
-Rank ( Commodities Silver ) | -- | 10 | 3 | --
+Rank ( Commodities Silver ) | -- | 7 | 2 | --
 
 Exit load
 Exit load of 1%, if redeemed within 15 days.
