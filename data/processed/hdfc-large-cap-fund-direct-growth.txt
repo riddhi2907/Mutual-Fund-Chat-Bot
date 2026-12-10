@@ -3,9 +3,9 @@ Category: Equity — Large Cap
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 09 Dec '26: ₹1,294.67
+NAV: 10 Dec '26: ₹1,286.27
 Min. for SIP: ₹100
-Fund size (AUM): ₹37,466.30 Cr
+Fund size (AUM): ₹41,863.23 Cr
 Expense ratio: 1.00%
 Rating: 4
 Fund benchmark: NIFTY 100 Total Return Index
@@ -39,18 +39,18 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +8.6% | +12.2% | +13.4% | +13.2%
+Fund returns | +8.6% | +12.2% | +13.3% | +13.2%
 Category average ( Equity Large Cap ) | +10.8% | +11.2% | +13.9% | +13.2%
-Rank ( Equity Large Cap ) | 55 | 10 | 14 | --
+Rank ( Equity Large Cap ) | 55 | 10 | 15 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 09 Dec '26: ₹1,294.67
+NAV: 10 Dec '26: ₹1,286.27
 
 Min. for SIP: ₹100
 
-Fund size (AUM): ₹37,466.30 Cr
+Fund size (AUM): ₹41,863.23 Cr
 
 Expense ratio: 1.00%
 
@@ -93,9 +93,9 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +8.6% | +12.2% | +13.4% | +13.2%
+Fund returns | +8.6% | +12.2% | +13.3% | +13.2%
 Category average ( Equity Large Cap ) | +10.8% | +11.2% | +13.9% | +13.2%
-Rank ( Equity Large Cap ) | 55 | 10 | 14 | --
+Rank ( Equity Large Cap ) | 55 | 10 | 15 | --
 
 Exit load
 Exit load of 1% if redeemed within 1 year
