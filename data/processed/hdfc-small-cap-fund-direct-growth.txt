@@ -9,7 +9,7 @@ Fund size (AUM): ₹40,825.89 Cr
 Expense ratio: 0.79%
 Rating: 2
 Fund benchmark: BSE 250 SmallCap Total Return Index
-Total AUM: ₹9,33,671.14 Cr
+Total AUM: ₹10,01,290.28 Cr
 Date of Incorporation: 10 Dec 1999
 Phone: 022 – 66316333
 Website: http://www.hdfcfund.com
@@ -39,7 +39,7 @@ The scheme seeks to provide long-term capital appreciation /income by investing 
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.7% | +13.7% | +17.7% | +17.8%
+Fund returns | +7.5% | +13.6% | +17.6% | +17.8%
 Category average ( Equity Small Cap ) | +12.6% | +15.7% | +18.5% | +20.0%
 Rank ( Equity Small Cap ) | 35 | 16 | 7 | --
 
@@ -58,7 +58,7 @@ Rating: 2
 
 Fund benchmark: BSE 250 SmallCap Total Return Index
 
-Total AUM: ₹9,33,671.14 Cr
+Total AUM: ₹10,01,290.28 Cr
 
 Date of Incorporation: 10 Dec 1999
 
@@ -93,7 +93,7 @@ The scheme seeks to provide long-term capital appreciation /income by investing 
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.7% | +13.7% | +17.7% | +17.8%
+Fund returns | +7.5% | +13.6% | +17.6% | +17.8%
 Category average ( Equity Small Cap ) | +12.6% | +15.7% | +18.5% | +20.0%
 Rank ( Equity Small Cap ) | 35 | 16 | 7 | --
 
