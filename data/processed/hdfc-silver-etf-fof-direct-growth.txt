@@ -3,7 +3,7 @@ Category: Commodities — Silver
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 11 Dec '26: ₹24.92
+NAV: 14 Dec '26: ₹24.46
 Min. for SIP: ₹100
 Fund size (AUM): ₹3,222.10 Cr
 Expense ratio: 0.22%
@@ -46,7 +46,7 @@ Rank ( Commodities Silver ) | -- | 11 | 5 | --
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 11 Dec '26: ₹24.92
+NAV: 14 Dec '26: ₹24.46
 
 Min. for SIP: ₹100
 

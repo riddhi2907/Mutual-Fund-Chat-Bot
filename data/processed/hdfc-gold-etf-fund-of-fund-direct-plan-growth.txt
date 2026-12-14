@@ -3,7 +3,7 @@ Category: Commodities — Gold
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 11 Dec '26: ₹39.38
+NAV: 14 Dec '26: ₹38.90
 Min. for SIP: --
 Fund size (AUM): ₹10,098.54 Cr
 Expense ratio: 0.20%
@@ -46,7 +46,7 @@ Rank ( Commodities Gold ) | 7 | 6 | 3 | --
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 11 Dec '26: ₹39.38
+NAV: 14 Dec '26: ₹38.90
 
 Min. for SIP: --
 
