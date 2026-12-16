@@ -3,7 +3,7 @@ Category: Equity — Small Cap
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 14 Dec '26: ₹156.43
+NAV: 15 Dec '26: ₹155.70
 Min. for SIP: ₹100
 Fund size (AUM): ₹40,825.89 Cr
 Expense ratio: 0.79%
@@ -39,14 +39,14 @@ The scheme seeks to provide long-term capital appreciation /income by investing 
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.5% | +13.6% | +17.6% | +17.8%
+Fund returns | +6.6% | +13.2% | +17.8% | +17.8%
 Category average ( Equity Small Cap ) | +12.7% | +15.3% | +18.4% | +20.0%
-Rank ( Equity Small Cap ) | 35 | 16 | 7 | --
+Rank ( Equity Small Cap ) | 33 | 17 | 7 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 14 Dec '26: ₹156.43
+NAV: 15 Dec '26: ₹155.70
 
 Min. for SIP: ₹100
 
@@ -93,9 +93,9 @@ The scheme seeks to provide long-term capital appreciation /income by investing 
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.5% | +13.6% | +17.6% | +17.8%
+Fund returns | +6.6% | +13.2% | +17.8% | +17.8%
 Category average ( Equity Small Cap ) | +12.7% | +15.3% | +18.4% | +20.0%
-Rank ( Equity Small Cap ) | 35 | 16 | 7 | --
+Rank ( Equity Small Cap ) | 33 | 17 | 7 | --
 
 Exit load
 Exit load of 1% if redeemed within 1 year
