@@ -3,7 +3,7 @@ Category: Equity — Large Cap
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 17 Dec '26: ₹1,296.97
+NAV: 18 Dec '26: ₹1,298.82
 Min. for SIP: ₹100
 Fund size (AUM): ₹41,863.23 Cr
 Expense ratio: 1.00%
@@ -46,7 +46,7 @@ Rank ( Equity Large Cap ) | 54 | 9 | 14 | --
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 17 Dec '26: ₹1,296.97
+NAV: 18 Dec '26: ₹1,298.82
 
 Min. for SIP: ₹100
 
