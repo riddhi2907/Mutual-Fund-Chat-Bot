@@ -3,21 +3,7 @@ Category: Equity — Small Cap
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 18 Dec '26: ₹157.08
-Min. for SIP: ₹100
-Fund size (AUM): ₹40,825.89 Cr
-Expense ratio: 0.79%
-Rating: 2
 Fund benchmark: BSE 250 SmallCap Total Return Index
-Total AUM: ₹10,01,290.28 Cr
-Date of Incorporation: 10 Dec 1999
-Phone: 022 – 66316333
-Website: http://www.hdfcfund.com
-Launch Date: 10 Dec 1999
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-Custodian: Citibank NA
-Registrar & Transfer Agent: Cams
-Email: [email protected]
 
 ## Minimum investments
 Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100
@@ -39,42 +25,14 @@ The scheme seeks to provide long-term capital appreciation /income by investing 
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.0% | +14.0% | +17.9% | +17.8%
+Fund returns | +7.0% | +14.3% | +18.0% | +17.7%
 Category average ( Equity Small Cap ) | +12.2% | +16.1% | +18.6% | +20.1%
-Rank ( Equity Small Cap ) | 35 | 18 | 7 | --
+Rank ( Equity Small Cap ) | 31 | 16 | 6 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 18 Dec '26: ₹157.08
-
-Min. for SIP: ₹100
-
-Fund size (AUM): ₹40,825.89 Cr
-
-Expense ratio: 0.79%
-
-Rating: 2
-
 Fund benchmark: BSE 250 SmallCap Total Return Index
-
-Total AUM: ₹10,01,290.28 Cr
-
-Date of Incorporation: 10 Dec 1999
-
-Phone: 022 – 66316333
-
-Website: http://www.hdfcfund.com
-
-Launch Date: 10 Dec 1999
-
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-
-Custodian: Citibank NA
-
-Registrar & Transfer Agent: Cams
-
-Email: [email protected]
 
 Minimum investments
 Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100
@@ -93,9 +51,9 @@ The scheme seeks to provide long-term capital appreciation /income by investing 
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.0% | +14.0% | +17.9% | +17.8%
+Fund returns | +7.0% | +14.3% | +18.0% | +17.7%
 Category average ( Equity Small Cap ) | +12.2% | +16.1% | +18.6% | +20.1%
-Rank ( Equity Small Cap ) | 35 | 18 | 7 | --
+Rank ( Equity Small Cap ) | 31 | 16 | 6 | --
 
 Exit load
 Exit load of 1% if redeemed within 1 year

@@ -3,21 +3,7 @@ Category: Equity — Large Cap
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 18 Dec '26: ₹1,298.82
-Min. for SIP: ₹100
-Fund size (AUM): ₹41,863.23 Cr
-Expense ratio: 1.00%
-Rating: 4
 Fund benchmark: NIFTY 100 Total Return Index
-Total AUM: ₹10,01,290.28 Cr
-Date of Incorporation: 10 Dec 1999
-Phone: 022 – 66316333
-Website: http://www.hdfcfund.com
-Launch Date: 10 Dec 1999
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-Custodian: HDFC Bank
-Registrar & Transfer Agent: Cams
-Email: [email protected]
 
 ## Minimum investments
 Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100
@@ -39,42 +25,14 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.9% | +12.9% | +13.6% | +13.2%
+Fund returns | +7.9% | +13.0% | +13.6% | +13.2%
 Category average ( Equity Large Cap ) | +9.4% | +11.5% | +13.8% | +13.1%
-Rank ( Equity Large Cap ) | 54 | 9 | 13 | --
+Rank ( Equity Large Cap ) | 51 | 9 | 11 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 18 Dec '26: ₹1,298.82
-
-Min. for SIP: ₹100
-
-Fund size (AUM): ₹41,863.23 Cr
-
-Expense ratio: 1.00%
-
-Rating: 4
-
 Fund benchmark: NIFTY 100 Total Return Index
-
-Total AUM: ₹10,01,290.28 Cr
-
-Date of Incorporation: 10 Dec 1999
-
-Phone: 022 – 66316333
-
-Website: http://www.hdfcfund.com
-
-Launch Date: 10 Dec 1999
-
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-
-Custodian: HDFC Bank
-
-Registrar & Transfer Agent: Cams
-
-Email: [email protected]
 
 Minimum investments
 Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100
@@ -93,9 +51,9 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.9% | +12.9% | +13.6% | +13.2%
+Fund returns | +7.9% | +13.0% | +13.6% | +13.2%
 Category average ( Equity Large Cap ) | +9.4% | +11.5% | +13.8% | +13.1%
-Rank ( Equity Large Cap ) | 54 | 9 | 13 | --
+Rank ( Equity Large Cap ) | 51 | 9 | 11 | --
 
 Exit load
 Exit load of 1% if redeemed within 1 year

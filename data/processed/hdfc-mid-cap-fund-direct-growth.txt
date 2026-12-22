@@ -3,21 +3,7 @@ Category: Equity — Mid Cap
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 18 Dec '26: ₹235.82
-Min. for SIP: ₹100
-Fund size (AUM): ₹1,09,847.79 Cr
-Expense ratio: 0.73%
-Rating: 4
 Fund benchmark: NIFTY Midcap 150 Total Return Index
-Total AUM: ₹10,01,290.28 Cr
-Date of Incorporation: 10 Dec 1999
-Phone: 022 – 66316333
-Website: http://www.hdfcfund.com
-Launch Date: 10 Dec 1999
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-Custodian: --
-Registrar & Transfer Agent: Cams
-Email: [email protected]
 
 ## Minimum investments
 Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100
@@ -39,42 +25,14 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +13.6% | +19.7% | +18.2% | +19.9%
+Fund returns | +14.0% | +19.9% | +18.3% | +19.7%
 Category average ( Equity Mid Cap ) | +12.6% | +15.9% | +17.4% | +18.4%
-Rank ( Equity Mid Cap ) | 16 | 4 | 8 | --
+Rank ( Equity Mid Cap ) | 12 | 4 | 6 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 18 Dec '26: ₹235.82
-
-Min. for SIP: ₹100
-
-Fund size (AUM): ₹1,09,847.79 Cr
-
-Expense ratio: 0.73%
-
-Rating: 4
-
 Fund benchmark: NIFTY Midcap 150 Total Return Index
-
-Total AUM: ₹10,01,290.28 Cr
-
-Date of Incorporation: 10 Dec 1999
-
-Phone: 022 – 66316333
-
-Website: http://www.hdfcfund.com
-
-Launch Date: 10 Dec 1999
-
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-
-Custodian: --
-
-Registrar & Transfer Agent: Cams
-
-Email: [email protected]
 
 Minimum investments
 Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100
@@ -93,9 +51,9 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +13.6% | +19.7% | +18.2% | +19.9%
+Fund returns | +14.0% | +19.9% | +18.3% | +19.7%
 Category average ( Equity Mid Cap ) | +12.6% | +15.9% | +17.4% | +18.4%
-Rank ( Equity Mid Cap ) | 16 | 4 | 8 | --
+Rank ( Equity Mid Cap ) | 12 | 4 | 6 | --
 
 Exit load
 Exit load of 1% if redeemed within 1 year.

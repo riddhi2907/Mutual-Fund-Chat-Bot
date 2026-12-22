@@ -3,21 +3,7 @@ Category: Commodities — Gold
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 18 Dec '26: ₹38.61
-Min. for SIP: --
-Fund size (AUM): ₹10,098.54 Cr
-Expense ratio: 0.20%
-Rating: 3
 Fund benchmark: Domestic Price of Gold
-Total AUM: ₹10,01,290.28 Cr
-Date of Incorporation: 10 Dec 1999
-Phone: 022 – 66316333
-Website: http://www.hdfcfund.com
-Launch Date: 10 Dec 1999
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-Custodian: --
-Registrar & Transfer Agent: Cams
-Email: [email protected]
 
 ## Minimum investments
 Min. for 1st investment -- Min. for 2nd investment -- Min. for SIP --
@@ -39,42 +25,14 @@ The Scheme seeks to generate capital appreciation by investing in units of HDFC 
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +24.8% | +19.4% | +15.1% | +9.4%
+Fund returns | +24.6% | +19.6% | +15.2% | +9.4%
 Category average ( Commodities Gold ) | +26.6% | +20.4% | +16.1% | +11.4%
-Rank ( Commodities Gold ) | 8 | 5 | 4 | --
+Rank ( Commodities Gold ) | 5 | 7 | 2 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 18 Dec '26: ₹38.61
-
-Min. for SIP: --
-
-Fund size (AUM): ₹10,098.54 Cr
-
-Expense ratio: 0.20%
-
-Rating: 3
-
 Fund benchmark: Domestic Price of Gold
-
-Total AUM: ₹10,01,290.28 Cr
-
-Date of Incorporation: 10 Dec 1999
-
-Phone: 022 – 66316333
-
-Website: http://www.hdfcfund.com
-
-Launch Date: 10 Dec 1999
-
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-
-Custodian: --
-
-Registrar & Transfer Agent: Cams
-
-Email: [email protected]
 
 Minimum investments
 Min. for 1st investment -- Min. for 2nd investment -- Min. for SIP --
@@ -93,9 +51,9 @@ The Scheme seeks to generate capital appreciation by investing in units of HDFC 
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +24.8% | +19.4% | +15.1% | +9.4%
+Fund returns | +24.6% | +19.6% | +15.2% | +9.4%
 Category average ( Commodities Gold ) | +26.6% | +20.4% | +16.1% | +11.4%
-Rank ( Commodities Gold ) | 8 | 5 | 4 | --
+Rank ( Commodities Gold ) | 5 | 7 | 2 | --
 
 Exit load
 Exit load of 1%, if redeemed within 15 days.

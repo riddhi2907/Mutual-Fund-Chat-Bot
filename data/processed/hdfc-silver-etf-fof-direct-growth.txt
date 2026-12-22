@@ -3,21 +3,7 @@ Category: Commodities — Silver
 
 ## Fund Overview
 Estimate returns on a SIP: SIP calculator
-NAV: 18 Dec '26: ₹24.22
-Min. for SIP: ₹100
-Fund size (AUM): ₹3,222.10 Cr
-Expense ratio: 0.22%
-Rating: 4
 Fund benchmark: Domestic Price of Silver
-Total AUM: ₹10,01,290.28 Cr
-Date of Incorporation: 10 Dec 1999
-Phone: 022 – 66316333
-Website: http://www.hdfcfund.com
-Launch Date: 10 Dec 1999
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-Custodian: --
-Registrar & Transfer Agent: Cams
-Email: [email protected]
 
 ## Minimum investments
 Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100
@@ -39,42 +25,14 @@ The scheme is seek to capital appreciation by investing in units of HDFC Silver 
 ### Returns and rankings
 Returns and rankings
 Name | 6M | 1Y | 3Y | All
-Fund returns | -39.0% | -27.9% | +23.9% | +24.0%
+Fund returns | -36.3% | -27.0% | +24.0% | +24.2%
 Category average ( Commodities Silver ) | -38.1% | -24.7% | +25.6% | +19.2%
-Rank ( Commodities Silver ) | -- | 10 | 6 | --
+Rank ( Commodities Silver ) | -- | 6 | 3 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
 
-NAV: 18 Dec '26: ₹24.22
-
-Min. for SIP: ₹100
-
-Fund size (AUM): ₹3,222.10 Cr
-
-Expense ratio: 0.22%
-
-Rating: 4
-
 Fund benchmark: Domestic Price of Silver
-
-Total AUM: ₹10,01,290.28 Cr
-
-Date of Incorporation: 10 Dec 1999
-
-Phone: 022 – 66316333
-
-Website: http://www.hdfcfund.com
-
-Launch Date: 10 Dec 1999
-
-Address: "HDFC House", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020
-
-Custodian: --
-
-Registrar & Transfer Agent: Cams
-
-Email: [email protected]
 
 Minimum investments
 Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100
@@ -93,9 +51,9 @@ The scheme is seek to capital appreciation by investing in units of HDFC Silver 
 
 Returns and rankings
 Name | 6M | 1Y | 3Y | All
-Fund returns | -39.0% | -27.9% | +23.9% | +24.0%
+Fund returns | -36.3% | -27.0% | +24.0% | +24.2%
 Category average ( Commodities Silver ) | -38.1% | -24.7% | +25.6% | +19.2%
-Rank ( Commodities Silver ) | -- | 10 | 6 | --
+Rank ( Commodities Silver ) | -- | 6 | 3 | --
 
 Exit load
 Exit load of 1%, if redeemed within 15 days.
