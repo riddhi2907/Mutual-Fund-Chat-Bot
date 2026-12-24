@@ -25,9 +25,9 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.9% | +13.0% | +13.6% | +13.2%
+Fund returns | +7.6% | +12.5% | +13.7% | +13.1%
 Category average ( Equity Large Cap ) | +9.4% | +11.5% | +13.8% | +13.1%
-Rank ( Equity Large Cap ) | 51 | 9 | 11 | --
+Rank ( Equity Large Cap ) | 55 | 9 | 14 | --
 
 ## Page Content
 Estimate returns on a SIP: SIP calculator
@@ -51,9 +51,9 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +7.9% | +13.0% | +13.6% | +13.2%
+Fund returns | +7.6% | +12.5% | +13.7% | +13.1%
 Category average ( Equity Large Cap ) | +9.4% | +11.5% | +13.8% | +13.1%
-Rank ( Equity Large Cap ) | 51 | 9 | 11 | --
+Rank ( Equity Large Cap ) | 55 | 9 | 14 | --
 
 Exit load
 Exit load of 1% if redeemed within 1 year
