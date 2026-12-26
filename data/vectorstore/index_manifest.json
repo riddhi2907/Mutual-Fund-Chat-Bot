@@ -2,7 +2,7 @@
   "bge_model_name": "BAAI/bge-small-en-v1.5",
   "collection_name": "hdfc_funds",
   "chunk_count": 35,
-  "embedded_at": "2026-12-25T11:57:37.252226Z",
+  "embedded_at": "2026-12-26T11:27:26.243296Z",
   "chunk_ids": [
     "hdfc-gold-etf-fund-of-fund-direct-plan-growth-fund_benchmark-001",
     "hdfc-gold-etf-fund-of-fund-direct-plan-growth-minimum_investments-001",

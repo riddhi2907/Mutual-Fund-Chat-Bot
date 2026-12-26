@@ -26,7 +26,7 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +7.3% | +12.4% | +13.6% | +13.1%
-Category average ( Equity Large Cap ) | +9.4% | +11.5% | +13.8% | +13.1%
+Category average ( Equity Large Cap ) | +8.9% | +11.0% | +13.8% | +13.0%
 Rank ( Equity Large Cap ) | 55 | 9 | 14 | --
 
 ## Page Content
@@ -52,7 +52,7 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
 Fund returns | +7.3% | +12.4% | +13.6% | +13.1%
-Category average ( Equity Large Cap ) | +9.4% | +11.5% | +13.8% | +13.1%
+Category average ( Equity Large Cap ) | +8.9% | +11.0% | +13.8% | +13.0%
 Rank ( Equity Large Cap ) | 55 | 9 | 14 | --
 
 Exit load
