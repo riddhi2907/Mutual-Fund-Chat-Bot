@@ -25,7 +25,7 @@ The Scheme seeks to generate capital appreciation by investing in units of HDFC 
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +23.4% | +19.6% | +14.8% | +9.2%
+Fund returns | +23.4% | +19.5% | +14.8% | +9.2%
 Category average ( Commodities Gold ) | +26.2% | +20.8% | +16.2% | +11.4%
 Rank ( Commodities Gold ) | 7 | 6 | 4 | --
 
@@ -51,7 +51,7 @@ The Scheme seeks to generate capital appreciation by investing in units of HDFC 
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +23.4% | +19.6% | +14.8% | +9.2%
+Fund returns | +23.4% | +19.5% | +14.8% | +9.2%
 Category average ( Commodities Gold ) | +26.2% | +20.8% | +16.2% | +11.4%
 Rank ( Commodities Gold ) | 7 | 6 | 4 | --
 

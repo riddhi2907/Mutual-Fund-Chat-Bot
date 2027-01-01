@@ -25,7 +25,7 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 ### Returns and rankings
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +12.5% | +18.8% | +18.0% | +19.6%
+Fund returns | +12.5% | +18.6% | +18.0% | +19.6%
 Category average ( Equity Mid Cap ) | +12.0% | +15.5% | +17.5% | +18.2%
 Rank ( Equity Mid Cap ) | 11 | 4 | 7 | --
 
@@ -51,7 +51,7 @@ The scheme seeks to provide long-term capital appreciation/income by investing p
 
 Returns and rankings
 Name | 3Y | 5Y | 10Y | All
-Fund returns | +12.5% | +18.8% | +18.0% | +19.6%
+Fund returns | +12.5% | +18.6% | +18.0% | +19.6%
 Category average ( Equity Mid Cap ) | +12.0% | +15.5% | +17.5% | +18.2%
 Rank ( Equity Mid Cap ) | 11 | 4 | 7 | --
 
